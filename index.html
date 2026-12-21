@@ -4,10 +4,44 @@
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <link rel="stylesheet" href="style.css">
-        <script src="script.js" defer></script>
         <title>Form Validation</title>
     </head>
     <body>
-        <h1>hello world</h1>
+        <form>
+            <p>
+                <label for="mail">Email</label>
+                <input type="email" name="mail" id="mail" minlength="8" required>
+                <span class="error" aria-live="polite"></span>
+            </p>
+
+            <p>
+                <label for="country">Country</label>
+                <input type="text" name="country" id="country" minlength="4" maxlength="56" pattern="[A-Za-z]" required>
+                <span class="error" aria-live="polite"></span>
+            </p>
+
+            <p>
+                <label for="postcode">Postal Code</label>
+                <input type="number" name="postcode" id="postcode" required>
+                <span class="error" aria-live="polite"></span>
+            </p>
+
+            <p>
+                <label for="Password">Password</label>
+                <input type="password" name="password" id="password" required>
+                <span class="error" aria-live="polite"></span>
+            </p>
+
+            <p>
+                <label for="conf-password">Confirm Password</label>
+                <input type="password" name="conf-password" id="conf-password" required>
+                <span class="error" aria-live="polite"></span>
+            </p>
+
+            <button>Submit</button>
+        </form>
+
+
+        <script src="script.js"></script>
     </body>
 </html>
