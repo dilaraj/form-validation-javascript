@@ -1,0 +1,25 @@
+{
+  "name": "form-validation-javascript",
+  "version": "1.0.0",
+  "description": "A browser form with live in-line data validation using JavaScript",
+  "homepage": "https://github.com/dilaraj/form-validation-javascript#readme",
+  "bugs": {
+    "url": "https://github.com/dilaraj/form-validation-javascript/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dilaraj/form-validation-javascript.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.1"
+  }
+}

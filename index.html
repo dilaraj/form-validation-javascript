@@ -16,19 +16,19 @@
 
             <p>
                 <label for="country">Country</label>
-                <input type="text" name="country" id="country" minlength="4" maxlength="56" pattern="[A-Za-z]" required>
+                <input type="text" name="country" id="country" pattern="[A-Za-z]{4,56}" required>
                 <span class="error" aria-live="polite"></span>
             </p>
 
             <p>
                 <label for="postcode">Postal Code</label>
-                <input type="number" name="postcode" id="postcode" required>
+                <input type="text" inputmode="numeric" name="postcode" id="postcode" pattern="[0-9]{4}" required>
                 <span class="error" aria-live="polite"></span>
             </p>
 
             <p>
                 <label for="Password">Password</label>
-                <input type="password" name="password" id="password" required>
+                <input type="password" name="password" id="password" pattern="(?=.*\d)(?=.*[A-Z])(?=.*[!*?^%$#@&gt;&lt;\x2d]).{8,}" required>
                 <span class="error" aria-live="polite"></span>
             </p>
 
